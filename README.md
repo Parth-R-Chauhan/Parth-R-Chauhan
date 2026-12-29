@@ -12,7 +12,7 @@
 
 ## 👨‍💻 ABOUT ME
 
-Hi, I'm **Parth Chauhan**, a Computer Engineering student passionate about Python programming and Data Analysis.
+### Hi, I'm **Parth Chauhan**, a Computer Engineering student passionate about Python programming and Data Analysis.
 
 I enjoy working with data, exploring new technologies, and continuously improving my technical and analytical skills.
 
