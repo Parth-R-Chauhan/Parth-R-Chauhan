@@ -4,15 +4,7 @@
 
 <br/>
 
-**COMPUTER ENGINEERING STUDENT**
-
-*Python Developer • Aspiring Data Analyst*
-
-<br/>
-
-<img src="https://img.shields.io/badge/Python-Developer-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data-Analysis-00A6D6?style=flat-square"/>
-<img src="https://img.shields.io/badge/Always-Learning-success?style=flat-square"/>
+## COMPUTER ENGINEERING STUDENT<br/>
 
 </div>
 
